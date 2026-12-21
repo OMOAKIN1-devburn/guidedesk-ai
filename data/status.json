@@ -1,0 +1,11 @@
+{
+  "overall": "operational",
+  "updated": "2026-12-20",
+  "demo": true,
+  "services": [
+    { "name": "Web app", "status": "operational" },
+    { "name": "Sign-in", "status": "operational" },
+    { "name": "Billing", "status": "operational" },
+    { "name": "Notifications", "status": "operational" }
+  ]
+}

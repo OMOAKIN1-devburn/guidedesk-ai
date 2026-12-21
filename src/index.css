@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-heading: "Manrope Variable", system-ui, sans-serif;
+  --font-body: "Inter Variable", system-ui, sans-serif;
+  --color-ink: #15181a;
+  --color-charcoal: #232729;
+  --color-ivory: #f6f2ea;
+  --color-paper: #fffdf8;
+  --color-line: #e2dccf;
+  --color-muted: #4b4f4e;
+  --color-teal: #2b6a65;
+  --color-teal-soft: #e4efec;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5;
+}
+
+html {
+  font-size: 100%;
+}
+body {
+  font-family: var(--font-body);
+  font-size: 1.0625rem; /* 17px base: never smaller */
+  line-height: 1.65;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  -webkit-text-size-adjust: 100%;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+:root {
+  --aic-font: var(--font-body);
+  --aic-ink: #15181a;
+  --aic-surface: #fffdf8;
+  --aic-border: #e2dccf;
+  --aic-accent: #2b6a65;
+  --aic-accent-ink: #ffffff;
+}

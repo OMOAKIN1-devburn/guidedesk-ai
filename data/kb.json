@@ -1,0 +1,549 @@
+[
+  {
+    "slug": "reset-your-password",
+    "title": "How to reset your password",
+    "category": "password-sign-in",
+    "summary": "Use the Forgot password link to get a reset email and choose a new password.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "forgot password",
+      "reset",
+      "change password",
+      "locked out",
+      "email link"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "If you cannot remember your password, you can set a new one yourself in a few minutes."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Go to the sign-in page and select Forgot password.",
+          "Enter the email address you used to create your account.",
+          "Open the email from Pathly. If you cannot see it, check your spam or junk folder.",
+          "Select the link in the email. The link expires after 60 minutes.",
+          "Choose a new password of at least 12 characters, then sign in."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Pathly support will never ask you for your password or for authentication codes. Do not share them with anyone."
+      },
+      {
+        "t": "p",
+        "text": "If the email does not arrive after 10 minutes, request a new link. If it still does not arrive, contact human support."
+      }
+    ],
+    "related": ["cannot-sign-in", "supported-browsers"]
+  },
+  {
+    "slug": "cannot-sign-in",
+    "title": "I can't sign in to my account",
+    "category": "account-access",
+    "summary": "Checks to try when sign-in fails, including typing errors, locked accounts and browser problems.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "login",
+      "log in",
+      "sign in",
+      "locked",
+      "wrong password",
+      "access denied"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Most sign-in problems have a simple cause. Work through these checks in order."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Check the email address for typing mistakes.",
+          "Make sure Caps Lock is off and re-type your password.",
+          "Select Forgot password and reset it if you are unsure.",
+          "Try a private or incognito window to rule out browser data problems.",
+          "Try a different supported browser."
+        ]
+      },
+      { "t": "h", "text": "If your account is locked" },
+      {
+        "t": "p",
+        "text": "After 5 failed sign-in attempts, the account is locked for 15 minutes. Wait, then try again, or reset your password."
+      },
+      {
+        "t": "note",
+        "text": "If none of these steps work, contact human support. Do not send your password or any codes in your message."
+      }
+    ],
+    "related": ["reset-your-password", "supported-browsers"]
+  },
+  {
+    "slug": "find-your-invoices",
+    "title": "Where to find your invoices",
+    "category": "billing",
+    "summary": "View and download past invoices from the billing section of your settings.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "invoice",
+      "receipt",
+      "billing history",
+      "download",
+      "pdf",
+      "payment"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Invoices for every payment are stored in your account. You can download them at any time."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings.",
+          "Select Billing, then Invoice history.",
+          "Find the invoice by its date.",
+          "Select Download to save it as a PDF."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "Invoices are also sent to your billing email address after each payment."
+      },
+      {
+        "t": "note",
+        "text": "If an invoice is missing or you believe a charge is wrong, contact human support. Never send full card numbers in a message."
+      }
+    ],
+    "related": ["change-or-cancel-subscription"]
+  },
+  {
+    "slug": "change-or-cancel-subscription",
+    "title": "How to change or cancel your subscription",
+    "category": "subscriptions",
+    "summary": "Switch plans or cancel from your subscription settings.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "plan",
+      "upgrade",
+      "downgrade",
+      "cancel",
+      "renewal",
+      "subscription"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "You can change or cancel your plan yourself from your account settings."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings.",
+          "Select Subscription.",
+          "To switch, choose Change plan and pick a new plan.",
+          "To cancel, choose Cancel subscription and confirm."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "After you cancel, you keep access until the end of the period you already paid for."
+      },
+      {
+        "t": "note",
+        "text": "This demo knowledge base does not include refund rules. For refund questions, contact human support."
+      }
+    ],
+    "related": ["find-your-invoices"]
+  },
+  {
+    "slug": "app-will-not-load",
+    "title": "The app won't load: basic troubleshooting",
+    "category": "troubleshooting",
+    "summary": "Quick checks to fix a blank page, endless loading or an error on start.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "blank page",
+      "loading",
+      "not working",
+      "error",
+      "slow",
+      "stuck",
+      "crash"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Try these checks in order. Most loading problems are fixed by the first three."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Check your internet connection by opening another website.",
+          "Refresh the page. On a computer, use Ctrl+Shift+R (Cmd+Shift+R on Mac) for a full refresh.",
+          "Open the app in a private or incognito window.",
+          "Turn off browser extensions, especially ad blockers, and try again.",
+          "Clear your browser cache and cookies for the site, then sign in again.",
+          "Check the service status for a current outage."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "If the problem continues, contact human support and tell them your browser, your device and what you see on screen."
+      }
+    ],
+    "related": ["supported-browsers", "cannot-sign-in"]
+  },
+  {
+    "slug": "supported-browsers",
+    "title": "Which browsers are supported",
+    "category": "browser-compatibility",
+    "summary": "Supported browsers, required settings and what to do if something looks wrong.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "chrome",
+      "firefox",
+      "safari",
+      "edge",
+      "browser",
+      "internet explorer",
+      "compatibility"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Pathly works best in the latest two versions of Chrome, Edge, Firefox and Safari."
+      },
+      { "t": "h", "text": "Required settings" },
+      {
+        "t": "p",
+        "text": "JavaScript and cookies must be turned on. Some extensions can block parts of the page."
+      },
+      { "t": "h", "text": "Not supported" },
+      {
+        "t": "p",
+        "text": "Internet Explorer is not supported. If the page looks broken, update your browser or switch to a supported one."
+      },
+      {
+        "t": "note",
+        "text": "Still seeing display problems after updating? Contact human support with your browser name and version."
+      }
+    ],
+    "related": ["app-will-not-load", "cannot-sign-in"]
+  },
+  {
+    "slug": "two-step-verification",
+    "title": "How to set up two-step verification",
+    "category": "password-sign-in",
+    "summary": "Add a second check to your sign-in using an authenticator app.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "2fa",
+      "two-factor",
+      "authenticator",
+      "security",
+      "backup codes",
+      "verification"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Two-step verification asks for a code from your phone in addition to your password, which helps protect your account."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings, then Security.",
+          "Select Two-step verification, then Set up.",
+          "Scan the QR code with an authenticator app on your phone.",
+          "Enter the 6-digit code from the app to confirm.",
+          "Save your backup codes somewhere safe and private."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Pathly support will never ask you for a code from your authenticator app or a backup code."
+      },
+      {
+        "t": "p",
+        "text": "If you lose your phone, sign in with a backup code. If you have no backup codes, contact human support."
+      }
+    ],
+    "related": ["reset-your-password", "cannot-sign-in"]
+  },
+  {
+    "slug": "update-your-email",
+    "title": "How to change the email address on your account",
+    "category": "account-access",
+    "summary": "Update your sign-in email and confirm the new address.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "email",
+      "change email",
+      "update email",
+      "new address",
+      "profile"
+    ],
+    "body": [
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings, then Profile.",
+          "Select Email and enter your new address.",
+          "Open the confirmation email sent to the new address and select the link.",
+          "Sign in with the new address from now on."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "Until you confirm the new address, your old address keeps working."
+      },
+      {
+        "t": "note",
+        "text": "If you can no longer open your old email and cannot sign in, contact human support."
+      }
+    ],
+    "related": ["cannot-sign-in", "reset-your-password"]
+  },
+  {
+    "slug": "update-payment-method",
+    "title": "How to update your payment method",
+    "category": "billing",
+    "summary": "Replace an expired or lost card in your billing settings.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "card",
+      "payment method",
+      "expired card",
+      "update card",
+      "billing details"
+    ],
+    "body": [
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings, then Billing.",
+          "Select Payment method, then Update.",
+          "Enter the new details in the secure payment form.",
+          "Save. Your next payment uses the new method."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Never send full card numbers, security codes or passwords in a support message or to the assistant."
+      }
+    ],
+    "related": ["payment-failed", "find-your-invoices"]
+  },
+  {
+    "slug": "payment-failed",
+    "title": "My payment failed",
+    "category": "billing",
+    "summary": "Common reasons a payment fails and how to try again.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "failed payment",
+      "declined",
+      "card declined",
+      "payment error",
+      "unpaid"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "If a payment fails, you will get an email. The most common reasons are an expired card, not enough funds, or your bank declining the payment."
+      },
+      {
+        "t": "steps",
+        "items": [
+          "Check that your card is valid and has not expired.",
+          "Update your payment method in Settings, then Billing.",
+          "Select Retry payment.",
+          "If it still fails, ask your bank whether they blocked the payment."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "If your bank says the payment was approved but Pathly still shows it as failed, contact human support."
+      }
+    ],
+    "related": ["update-payment-method", "find-your-invoices"]
+  },
+  {
+    "slug": "compare-plans",
+    "title": "What each plan includes",
+    "category": "subscriptions",
+    "summary": "An overview of the three demo plans: Free, Plus and Team.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "plans",
+      "free",
+      "plus",
+      "team",
+      "features",
+      "pricing",
+      "compare"
+    ],
+    "body": [
+      {
+        "t": "p",
+        "text": "Pathly has three plans. This is demo content for a fictional app."
+      },
+      { "t": "h", "text": "Free" },
+      { "t": "p", "text": "Basic features for one person." },
+      { "t": "h", "text": "Plus" },
+      {
+        "t": "p",
+        "text": "More storage and email support with priority handling."
+      },
+      { "t": "h", "text": "Team" },
+      { "t": "p", "text": "A shared workspace for several people." },
+      {
+        "t": "note",
+        "text": "Prices and exact limits are not listed in this demo knowledge base. For billing amounts, contact human support."
+      }
+    ],
+    "related": ["change-or-cancel-subscription", "renewal-reminders"]
+  },
+  {
+    "slug": "renewal-reminders",
+    "title": "When does my subscription renew?",
+    "category": "subscriptions",
+    "summary": "Find your renewal date and manage reminder emails.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "renewal",
+      "renew",
+      "next payment",
+      "reminder",
+      "billing date"
+    ],
+    "body": [
+      {
+        "t": "steps",
+        "items": [
+          "Sign in and open Settings, then Subscription.",
+          "Your next renewal date is shown under your plan name.",
+          "To change reminder emails, open Settings, then Notifications."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "To stop a renewal, cancel before the renewal date. You keep access until the end of the period you paid for."
+      }
+    ],
+    "related": ["change-or-cancel-subscription", "compare-plans"]
+  },
+  {
+    "slug": "sync-problems",
+    "title": "My data is not syncing between devices",
+    "category": "app-issues",
+    "summary": "Checks to try when changes do not appear on another device.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "sync",
+      "not updating",
+      "missing changes",
+      "devices",
+      "out of date"
+    ],
+    "body": [
+      {
+        "t": "steps",
+        "items": [
+          "Check that both devices are online.",
+          "Confirm you are signed in to the same account on both.",
+          "Refresh the page, or close and reopen the app.",
+          "Sign out and sign in again on the device that is out of date.",
+          "Wait a few minutes, then check again."
+        ]
+      },
+      {
+        "t": "note",
+        "text": "Do not reinstall or clear data before checking another device, in case there are unsynced changes on it."
+      },
+      {
+        "t": "p",
+        "text": "If the problem continues, contact human support and tell them which devices and browsers you are using."
+      }
+    ],
+    "related": ["app-will-not-load", "clear-cache-and-cookies"]
+  },
+  {
+    "slug": "notifications-not-arriving",
+    "title": "I'm not getting notifications",
+    "category": "app-issues",
+    "summary": "Check Pathly settings, device permissions and spam folders.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "notifications",
+      "alerts",
+      "emails not arriving",
+      "push",
+      "reminders"
+    ],
+    "body": [
+      {
+        "t": "steps",
+        "items": [
+          "Open Settings, then Notifications, and make sure the ones you want are turned on.",
+          "Check that your browser or phone allows notifications from Pathly.",
+          "Turn off Do Not Disturb or Focus mode on your device.",
+          "For emails, check your spam or junk folder."
+        ]
+      },
+      {
+        "t": "p",
+        "text": "If you still receive nothing, contact human support."
+      }
+    ],
+    "related": ["sync-problems", "app-will-not-load"]
+  },
+  {
+    "slug": "clear-cache-and-cookies",
+    "title": "How to clear your browser cache and cookies",
+    "category": "troubleshooting",
+    "summary": "Steps for Chrome, Edge, Firefox and Safari.",
+    "updated": "2026-12-01",
+    "keywords": [
+      "cache",
+      "cookies",
+      "clear data",
+      "browser data",
+      "reset browser"
+    ],
+    "body": [
+      {
+        "t": "note",
+        "text": "Clearing cookies signs you out of websites. Make sure you can sign in again first."
+      },
+      { "t": "h", "text": "Chrome and Edge" },
+      {
+        "t": "steps",
+        "items": [
+          "Press Ctrl+Shift+Delete (Cmd+Shift+Delete on Mac).",
+          "Choose a time range, and tick Cookies and Cached images and files.",
+          "Select Clear data."
+        ]
+      },
+      { "t": "h", "text": "Firefox" },
+      {
+        "t": "steps",
+        "items": [
+          "Press Ctrl+Shift+Delete.",
+          "Tick Cookies and Cache, then select OK."
+        ]
+      },
+      { "t": "h", "text": "Safari" },
+      {
+        "t": "steps",
+        "items": [
+          "Open Safari settings and go to Privacy.",
+          "Select Manage Website Data, find the site, and choose Remove."
+        ]
+      }
+    ],
+    "related": ["app-will-not-load", "supported-browsers"]
+  }
+]

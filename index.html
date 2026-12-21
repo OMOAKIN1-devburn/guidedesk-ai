@@ -1,0 +1,58 @@
+<!doctype html> +
+<html lang="en">
+  <head>
+    <script>
+      window.addEventListener("error", function (e) {
+        show(
+          e.message +
+            "\n" +
+            (e.error && e.error.stack
+              ? e.error.stack
+              : (e.filename || "") + ":" + (e.lineno || "")),
+        );
+      });
+      window.addEventListener("unhandledrejection", function (e) {
+        show("Promise: " + (e.reason && (e.reason.message || e.reason)));
+      });
+      function show(msg) {
+        var d = document.getElementById("dbg");
+        if (!d) {
+          d = document.createElement("pre");
+          d.id = "dbg";
+          d.style.cssText =
+            "position:fixed;left:0;right:0;bottom:0;z-index:99999;margin:0;padding:8px;background:#7f1d1d;color:#fff;font:12px/1.4 monospace;white-space:pre-wrap;max-height:50vh;overflow:auto";
+          document.documentElement.appendChild(d);
+        }
+        d.textContent += msg + "\n";
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GuideDesk AI: Support centre with an AI assistant</title>
+    <meta
+      name="description"
+      content="Search help articles, troubleshoot problems and ask an AI support assistant that answers from real documentation."
+    />
+    <link rel="canonical" href="https://guidedesk-ai.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="GuideDesk AI" />
+    <meta
+      property="og:description"
+      content="A support centre with an AI assistant that answers from its own documentation."
+    />
+    <meta property="og:url" content="https://guidedesk-ai.netlify.app/" />
+    <meta
+      property="og:image"
+      content="https://guidedesk-ai.netlify.app/og.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Search Console tag goes here later:
+  <meta name="google-site-verification" content="..." /> -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
