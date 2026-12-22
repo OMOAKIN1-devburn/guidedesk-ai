@@ -1,8 +1,11 @@
 import { AiChatInline } from '@tensorpass/aiconnect-react';
 import Container from '../components/Container';
 import { ASSISTANT_SYSTEM, SUGGESTIONS, TOOL_LABELS } from '../lib/assistant';
+import { helpTools } from '../lib/helpTools';
+import { SIMPLE_SYSTEM } from '../lib/simpleMode';
 
 export default function Assistant() {
+  const hasWallet = 'aiwallet' in window || /Android/i.test(navigator.userAgent);
   return (
     <Container className="py-10 lg:py-14">
       <h1 className="text-3xl font-extrabold sm:text-4xl lg:text-5xl">AI support assistant</h1>
@@ -14,8 +17,8 @@ export default function Assistant() {
       <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <div className="min-w-0">
           <AiChatInline
-            system={ASSISTANT_SYSTEM}
-            mcp="/api/mcp"
+            system={hasWallet ? SIMPLE_SYSTEM : ASSISTANT_SYSTEM}
+            tools={hasWallet ? undefined : helpTools}
             title="GuideDesk assistant"
             intro="Tell me what is going wrong. If it is stressful, we will go through it step by step."
             placeholder="Describe your problem, or attach a screenshot"

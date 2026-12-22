@@ -1,75 +1,56 @@
-# React + TypeScript + Vite
+# GuideDesk AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A support centre with an AI assistant that answers from its own help articles. It's a demo built around a fictional app called Pathly.
 
-Currently, two official plugins are available:
+**Live site:** https://guidedesk-ai.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- 15 help articles with search and categories
+- AI assistant that answers from those articles, and says when an answer is general knowledge
+- Screenshot and image attachments
+- Runs on the visitor's own AI account, so the site holds no AI provider key
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Using the assistant on Android
 
-## Expanding the ESLint configuration
+1. Install the **TensorPass** app from Google Play.
+2. In the app, connect an AI account such as Gemini.
+3. Tap **Browser** and open https://guidedesk-ai.netlify.app/assistant
+4. Approve the site, then ask your question.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Using it on a laptop
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Add the **AI Wallet** browser extension and connect your AI account, or sign in with TensorPass on the assistant page.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## How it works
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+The chat uses TensorPass AI Connect. By default, the AI searches the articles with three tools that run in the browser. When an AI Wallet is detected, or on Android, the articles are sent with the instructions instead.
 
+## What I tested
+
+| Setup                                          | Result                        |
+| ---------------------------------------------- | ----------------------------- |
+| Laptop, Firefox, TensorPass sign-in (local)    | Works                         |
+| Laptop, Firefox, AI Wallet with Gemini (local) | Works                         |
+| Android, TensorPass app browser, Gemini        | Works                         |
+| Android, Chrome connected to TensorPass app    | Connects, but stops answering |
+
+iPhone, iPad, ChatGPT and Claude have not been tested.
+
+## Known limitations
+
+- Gemini through AI Wallet failed after using the article search tools. Sending the articles with the instructions works around this.
+- TensorPass sign-in has usage limits.
+
+## Built with
+
+React, TypeScript, Vite, Tailwind CSS, TensorPass AI Connect, Netlify
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+TensorPass sign-in needs your own site key in `.env.local`.

@@ -20,6 +20,11 @@
 html {
   font-size: 100%;
 }
+@media (min-width: 900px) and (pointer: coarse) {
+  html {
+    font-size: 135%;
+  }
+}
 body {
   font-family: var(--font-body);
   font-size: 1.0625rem; /* 17px base: never smaller */
@@ -46,4 +51,28 @@ h3 {
   --aic-border: #e2dccf;
   --aic-accent: #2b6a65;
   --aic-accent-ink: #ffffff;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      60rem 40rem at 85% -10%,
+      rgba(43, 106, 101, 0.24),
+      transparent 60%
+    ),
+    radial-gradient(
+      45rem 35rem at -10% 35%,
+      rgba(43, 106, 101, 0.15),
+      transparent 60%
+    ),
+    linear-gradient(to right, rgba(21, 24, 26, 0.045) 1px, transparent 1px) 0
+      0 / 48px 48px,
+    linear-gradient(to bottom, rgba(21, 24, 26, 0.045) 1px, transparent 1px) 0
+      0 / 48px 48px;
+  filter: grayscale(calc(1 - var(--reveal, 1)));
 }
