@@ -6,6 +6,8 @@ Rather than relying on a generic chatbot, the assistant can use the support cent
 
 Live project: https://guidedesk-ai.netlify.app
 
+GitHub repository: https://github.com/OMOAKIN1-devburn/guidedesk-ai
+
 Screenshots
 
 Homepage
