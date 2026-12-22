@@ -1,56 +1,104 @@
-# GuideDesk AI
+GuideDesk AI
 
-A support centre with an AI assistant that answers from its own help articles. It's a demo built around a fictional app called Pathly.
+GuideDesk AI is a demonstration customer support centre built around a fictional application called Pathly. It combines searchable help documentation with an AI assistant that helps users find answers to common problems.
 
-**Live site:** https://guidedesk-ai.netlify.app
+Rather than relying on a generic chatbot, the assistant can use the support centre's own help articles to provide relevant answers. When the documentation does not cover a question, it can identify the response as general knowledge.
 
-## Features
+Live project: https://guidedesk-ai.netlify.app
 
-- 15 help articles with search and categories
-- AI assistant that answers from those articles, and says when an answer is general knowledge
-- Screenshot and image attachments
-- Runs on the visitor's own AI account, so the site holds no AI provider key
+Screenshots
 
-## Using the assistant on Android
+Homepage
 
-1. Install the **TensorPass** app from Google Play.
-2. In the app, connect an AI account such as Gemini.
-3. Tap **Browser** and open https://guidedesk-ai.netlify.app/assistant
-4. Approve the site, then ask your question.
+"GuideDesk AI homepage" (screenshots/homepage.png)
 
-## Using it on a laptop
+Help centre
 
-Add the **AI Wallet** browser extension and connect your AI account, or sign in with TensorPass on the assistant page.
+"GuideDesk AI help centre" (screenshots/help-centre.png)
 
-## How it works
+AI assistant
 
-The chat uses TensorPass AI Connect. By default, the AI searches the articles with three tools that run in the browser. When an AI Wallet is detected, or on Android, the articles are sent with the instructions instead.
+"GuideDesk AI assistant answering a question" (screenshots/ai-assistant.png)
 
-## What I tested
+Features
 
-| Setup                                          | Result                        |
-| ---------------------------------------------- | ----------------------------- |
-| Laptop, Firefox, TensorPass sign-in (local)    | Works                         |
-| Laptop, Firefox, AI Wallet with Gemini (local) | Works                         |
-| Android, TensorPass app browser, Gemini        | Works                         |
-| Android, Chrome connected to TensorPass app    | Connects, but stops answering |
+- Help documentation: 15 support articles covering account access, passwords, billing, subscriptions, troubleshooting and other common issues.
+- Search and filtering: Users can search the articles or browse them by topic.
+- AI-powered support: The assistant uses the help documentation to answer questions.
+- Source awareness: It distinguishes between answers based on the help articles and general knowledge.
+- Screenshot attachments: Users can attach images to explain a problem.
+- User-owned AI account: The assistant runs through the visitor's connected AI account, so the website does not need to store an AI provider API key.
+
+How the AI assistant works
+
+The assistant is integrated using TensorPass AI Connect.
+
+By default, it uses three browser-based tools to search the help articles and retrieve relevant information.
+
+When an AI Wallet is detected, or when the site is opened through the TensorPass Android app, the articles are provided alongside the assistant's instructions instead.
+
+This allows the assistant to work with the documentation while using the visitor's own connected AI account.
+
+Using the assistant
+
+On Android
+
+1. Install the TensorPass app.
+2. Connect an AI account, such as Gemini.
+3. Open the Browser section in TensorPass.
+4. Visit https://guidedesk-ai.netlify.app/assistant
+5. Approve the website and start asking questions.
+
+On a laptop
+
+1. Install the AI Wallet browser extension.
+2. Connect an available AI account.
+3. Open the GuideDesk AI assistant.
+4. Approve the site and start a conversation.
+
+TensorPass sign-in is also available.
+
+Testing
+
+I tested the application across different browser and device setups.
+
+Environment| Result
+Laptop, Firefox, TensorPass sign-in (local)| Working
+Laptop, Firefox, AI Wallet with Gemini (local)| Working
+Android, TensorPass app browser with Gemini| Working
+Android, Chrome connected to TensorPass app| Connects, but stops answering
 
 iPhone, iPad, ChatGPT and Claude have not been tested.
 
-## Known limitations
+Known limitations
 
-- Gemini through AI Wallet failed after using the article search tools. Sending the articles with the instructions works around this.
+- Gemini through AI Wallet encountered issues after using the article-search tools. Sending the articles with the assistant's instructions provides a workaround.
 - TensorPass sign-in has usage limits.
+- The support articles describe a fictional application and are intended for demonstration purposes.
 
-## Built with
+Built with
 
-React, TypeScript, Vite, Tailwind CSS, TensorPass AI Connect, Netlify
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- TensorPass AI Connect
+- Netlify
 
-## Run it locally
+Running locally
 
-```bash
+Clone the repository and install the dependencies:
+
 npm install
-npm run dev
-```
 
-TensorPass sign-in needs your own site key in `.env.local`.
+Start the development server:
+
+npm run dev
+
+TensorPass sign-in requires your own site key configured in ".env.local".
+
+About the project
+
+GuideDesk AI was built to explore how AI can work alongside structured help documentation to make customer support more useful.
+
+The project also gave me the opportunity to work with AI integration, browser-based tools, user-provided AI accounts and cross-device testing.
